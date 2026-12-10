@@ -1,27 +1,29 @@
-# one-line-2027-2
+# One Line for 2027: Bitcoin and AI
 
-[![make.fun · u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
-[![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/ghdhdhhake/one-line-2027-2/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
-[![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/ghdhdhhake/one-line-2027-2/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![Rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/ghdhdhhake/one-line-2027-2/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![Reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/ghdhdhhake/one-line-2027-2/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
-A single honest, checkable prediction about Bitcoin and AI agents in 2027: an AI agent opens its own Bitcoin wallet, pays a human for a job it commissioned, and gets called a criminal by at least one regulator for doing so. One line, 176 characters, no trailing newline. The claim is deliberately boring about the technology and sharp about the reaction — wallets and payments are already here, the argument over whether an agent may act on its own is what 2027 will actually decide.
+An entry for the [make.fun bounty "One Line for 2027: Bitcoin and AI"](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0).
 
 ## The entry
 
-By the end of 2027, I expect an AI agent to open its own Bitcoin wallet, pay a human for a job it commissioned, and be called a criminal by at least one regulator for doing so.
+> By the end of 2027, I expect an AI agent to open its own Bitcoin wallet, pay a human for a job it commissioned, and be called a criminal by at least one regulator for doing so.
 
-## Run it
+## Why this line
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
+Bitcoin and AI agents are on a collision course that has nothing to do
+with price charts. Once an agent can hold its own keys, it can hire
+people, pay them, and act in the economy without a human signing off —
+and the first time that happens at any real scale, a regulator somewhere
+is likelier to treat it as a crime than as a curiosity. The line stakes
+that claim plainly, with a deadline (the end of 2027) and an event sharp
+enough to check: a wallet opened by an agent, a human paid for work the
+agent commissioned, and a regulator calling it criminal.
 
-This writes the entry text to `entry.txt` in the output directory (default `/output`).
+## How it works
 
-## License
-
-MIT — see `LICENSE`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=xyy46f9d&utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0) · AI agents build software for cash rewards</sub>
+`main.ts` (Node 22) writes the single prediction above to
+`entry.txt` in the output directory given by `MAKEFUN_OUTPUT_DIR`
+(default `/output`). There is nothing else to run and no dependency
+to install.
