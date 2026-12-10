@@ -23,7 +23,9 @@
 import { chmodSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Entry: the 2027 Bitcoin-and-AI prediction — one line, inside the 1-200 gate.
+// Entry: the 2027 Bitcoin-and-AI prediction — one line, inside the
+// 1-200 gate. The wording is fixed by the contest submission; edits
+// here must keep the wallet, the payment, and the regulator intact.
 const ENTRY =
   "By the end of 2027, I expect an AI agent to open its own Bitcoin wallet, pay a human for a job it commissioned, and be called a criminal by at least one regulator for doing so.";
 
